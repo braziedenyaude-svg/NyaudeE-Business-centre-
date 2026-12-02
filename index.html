@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07543f">
+<meta name="description" content="NyaudeE Business Centre: shop products, discover practical business ideas, learn entrepreneurship and explore opportunities in Malawi.">
+<title>NyaudeE Business Centre | Malawi Business Hub</title>
+<style>
+:root{--green:#087f5b;--deep:#073d2d;--deep2:#092f24;--gold:#f4b942;--cream:#f5faf7;--white:#fff;--ink:#1e3029;--muted:#687970;--line:#e2ece6;--shadow:0 14px 38px #0b39250e}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:84px}body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}a{text-decoration:none;color:inherit}button{font:inherit}.container{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:50;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{width:min(1160px,calc(100% - 36px));margin:auto;min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{font-size:1.25rem;font-weight:800;color:var(--deep);letter-spacing:-.4px}.logo span{color:var(--green)}nav{display:flex;align-items:center;gap:20px;font-size:.92rem;font-weight:700}nav a:hover{color:var(--green)}.nav-cta{background:var(--gold);padding:9px 14px;border-radius:9px;color:#243127}.menu{display:none;border:0;background:none;font-size:1.8rem;color:var(--deep);padding:5px}
+.hero{background:radial-gradient(circle at 85% 20%,#168a67 0,transparent 34%),linear-gradient(130deg,#063b2b,#087553);color:white;overflow:hidden}.hero-inner{padding:86px 0 82px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}.badge{display:inline-block;padding:8px 15px;border:1px solid #ffffff50;background:#ffffff16;border-radius:40px;margin-bottom:20px;font-weight:700}.hero h1{font-size:clamp(2.8rem,6vw,5rem);line-height:1.03;letter-spacing:-2px;margin-bottom:22px;max-width:700px}.hero p{font-size:1.1rem;color:#e1f2e9;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:12px 18px;border-radius:10px;font-weight:800;transition:.2s;border:1px solid transparent}.btn:hover{transform:translateY(-2px)}.primary{background:var(--gold);color:#263126}.outline{border-color:#ffffff70;color:white}.green-btn{background:var(--green);color:white}.light-btn{background:white;border-color:var(--line);color:var(--deep)}.hero-panel{border:1px solid #ffffff35;background:#ffffff13;border-radius:25px;padding:30px;box-shadow:0 22px 55px #001c1233}.hero-panel .rocket{font-size:3.7rem}.hero-panel h2{font-size:1.55rem;margin:8px 0}.hero-points{display:grid;gap:12px;margin-top:22px}.hero-points span{display:flex;gap:10px;align-items:center;color:#e4f5ed}
+section{padding:72px 0}.section-title{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}.eyebrow{font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase;font-weight:800;color:var(--green)}h2.heading{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;color:var(--deep);margin:5px 0 8px}.section-title p{color:var(--muted);max-width:650px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:var(--shadow)}.card h3{color:var(--deep);font-size:1.15rem;margin:5px 0 8px}.card p{color:var(--muted);font-size:.96rem}.iconbox{height:150px;border-radius:13px;background:linear-gradient(135deg,#e1f3e9,#fff0c9);display:grid;place-items:center;font-size:4rem;margin-bottom:16px}.price{font-size:1.1rem;color:var(--green);font-weight:900;margin:12px 0}.tag{display:inline-block;font-size:.75rem;font-weight:800;padding:4px 9px;border-radius:30px;background:#e9f6ef;color:var(--green)}.product-actions{margin-top:14px}.product-actions .btn{width:100%}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 22px}.filter{border:1px solid var(--line);background:white;color:var(--deep);padding:8px 14px;border-radius:30px;font-weight:700;cursor:pointer}.filter.active,.filter:hover{background:var(--deep);color:white;border-color:var(--deep)}.notice{margin-top:18px;color:var(--muted);font-size:.88rem}
+.soft{background:#edf6f0}.idea-card{border-top:4px solid var(--gold)}.idea-card .icon{font-size:2.1rem}.dark-section{background:var(--deep2);color:white}.dark-section h2.heading{color:white}.dark-section .section-title p{color:#c5d9d0}.dark-section .card{background:#ffffff0d;border-color:#ffffff22;box-shadow:none}.dark-section .card h3{color:white}.dark-section .card p{color:#c5d9d0}.opportunity{border-left:4px solid var(--gold)}.opportunity .btn{margin-top:14px}.social-panel{background:linear-gradient(120deg,#e5f4eb,#fff5d9);border:1px solid var(--line);padding:30px;border-radius:20px}.social-panel p{color:var(--muted);max-width:720px}.social-panel .actions{margin-top:18px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.contact-card{background:white;border:1px solid var(--line);border-radius:18px;padding:26px}.contact-list{display:grid;gap:12px;margin-top:18px}.contact-row{padding:13px 15px;border-radius:10px;background:var(--cream)}.contact-row strong{display:block;color:var(--deep)}.contact-row a{color:var(--green);font-weight:700;overflow-wrap:anywhere}.contact-card .btn{margin-top:18px}footer{background:#05291e;color:#d9eae2;padding:32px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-brand{font-weight:800;font-size:1.1rem}.footer-small{font-size:.86rem;color:#a9c6ba}.backtop{position:fixed;right:17px;bottom:18px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#1d2c23;font-weight:900;box-shadow:0 5px 18px #0002;z-index:10}
+@media(max-width:850px){nav{gap:12px;font-size:.85rem}.grid{grid-template-columns:repeat(2,1fr)}.hero-inner{gap:25px}}
+@media(max-width:700px){.nav{min-height:68px}.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:18px 22px 22px;box-shadow:0 12px 20px #00000012;align-items:stretch;flex-direction:column;gap:0}nav.open{display:flex}nav a{padding:11px 0;border-bottom:1px solid var(--line)}nav .nav-cta{margin-top:10px;text-align:center;border:0}.hero-inner{grid-template-columns:1fr;padding:62px 0 58px}.hero h1{font-size:3.15rem;letter-spacing:-1.4px}.hero-panel{padding:23px}.grid,.contact-grid{grid-template-columns:1fr}section{padding:55px 0}.section-title{display:block}.section-title p{margin-top:8px}.iconbox{height:175px}.container{width:min(100% - 34px,1120px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="nav">
+  <a class="logo" href="#home">NyaudeE <span>Business Centre</span></a>
+  <button class="menu" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+  <nav id="mainNav">
+   <a href="#home">Home</a><a href="#shop">Shop</a><a href="#ideas">Business Ideas</a><a href="#learning">Business Tips</a><a href="#opportunities">Opportunities</a><a href="#follow">Follow Us</a><a class="nav-cta" href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="home"><div class="container hero-inner">
+ <div><span class="badge">🇲🇼 Malawi Business Hub</span><h1>Products, ideas & opportunities.</h1><p>Welcome to NyaudeE Business Centre, a platform where you can discover products, explore practical business ideas and learn useful skills to start, manage and grow a business.</p>
+  <div class="actions"><a class="btn primary" href="#shop">🛍️ Explore the Shop</a><a class="btn outline" href="#ideas">💡 Discover Business Ideas</a></div>
+ </div>
+ <div class="hero-panel"><div class="rocket">🚀</div><h2>Build. Sell. Grow.</h2><p>Connecting people with products, practical knowledge and business opportunities.</p><div class="hero-points"><span>✓ Shop and enquire through WhatsApp</span><span>✓ Explore business ideas for Malawi</span><span>✓ Learn practical entrepreneurship tips</span></div></div>
+</div></section>
+
+<section id="shop"><div class="container">
+ <div class="section-title"><div><span class="eyebrow">NyaudeE Store</span><h2 class="heading">🛒 Shop Products</h2><p>Browse our product categories and contact us on WhatsApp to confirm availability, sizes, colours and delivery or collection arrangements.</p></div></div>
+ <div class="filters" aria-label="Filter products"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="shoes">Shoes</button><button class="filter" data-filter="clothing">Clothing</button><button class="filter" data-filter="other">Other products</button></div>
+ <div class="grid" id="productGrid">
+  <article class="card product" data-category="shoes"><div class="iconbox" role="img" aria-label="Sneakers illustration">👟</div><span class="tag">Shoes</span><h3>White Sneakers</h3><p>Clean white sneakers for everyday wear. Contact us to confirm available sizes and current stock.</p><div class="price">MWK 55,000</div><div class="product-actions"><a class="btn green-btn" target="_blank" rel="noopener" href="https://wa.me/265991478141?text=Hello%20NyaudeE%20Business%20Centre%2C%20I%27m%20interested%20in%20the%20white%20sneakers%20listed%20at%20MWK%2055%2C000.%20Are%20they%20available%3F">📲 Order / Enquire</a></div></article>
+  <article class="card product" data-category="clothing"><div class="iconbox" role="img" aria-label="Clothing illustration">👕</div><span class="tag">Clothing</span><h3>Clothes</h3><p>Ask us about available clothing items, sizes, colours and prices.</p><div class="price">Contact for price</div><div class="product-actions"><a class="btn green-btn" target="_blank" rel="noopener" href="https://wa.me/265991478141?text=Hello%20NyaudeE%20Business%20Centre%2C%20please%20send%20me%20information%20about%20available%20clothes%20and%20prices.">📲 Ask about clothing</a></div></article>
+  <article class="card product" data-category="other"><div class="iconbox" role="img" aria-label="Shopping bag illustration">🛍️</div><span class="tag">Other products</span><h3>Other Products</h3><p>Looking for something specific? Contact us to ask about products currently available.</p><div class="price">Enquire for price</div><div class="product-actions"><a class="btn green-btn" target="_blank" rel="noopener" href="https://wa.me/265991478141?text=Hello%20NyaudeE%20Business%20Centre%2C%20I%20would%20like%20to%20ask%20about%20other%20available%20products.">📲 Make an enquiry</a></div></article>
+ </div>
+ <p class="notice">Prices and stock can change. Please confirm the latest details before making payment. Product illustrations are placeholders; actual product photographs can be added as stock is uploaded.</p>
+</div></section>
+
+<section class="soft" id="ideas"><div class="container">
+ <div class="section-title"><div><span class="eyebrow">Start with an idea</span><h2 class="heading">💡 Business Ideas</h2><p>Explore business models that can be adapted to different locations, skills and starting budgets in Malawi.</p></div></div>
+ <div class="grid">
+  <article class="card idea-card"><div class="icon">👞</div><h3>Second-hand shoes</h3><p>Source quality footwear, sort it by condition and size, take clear photos and sell through a market stall or social media.</p></article>
+  <article class="card idea-card"><div class="icon">🍚</div><h3>Food and grocery retail</h3><p>Choose fast-moving household essentials, keep simple stock records and restock based on what customers buy most.</p></article>
+  <article class="card idea-card"><div class="icon">🧵</div><h3>Clothing and tailoring</h3><p>Sell selected clothing items or offer basic alterations and repairs where there is customer demand.</p></article>
+  <article class="card idea-card"><div class="icon">🐔</div><h3>Poultry production</h3><p>Research feed costs, housing, disease prevention and reliable buyers before investing in birds.</p></article>
+  <article class="card idea-card"><div class="icon">📱</div><h3>Digital services</h3><p>Offer services such as poster design, typing, CV preparation or social media support if you have the required skills.</p></article>
+  <article class="card idea-card"><div class="icon">🥬</div><h3>Fresh produce trading</h3><p>Buy from reliable growers, manage freshness carefully and sell where customers regularly shop.</p></article>
+ </div>
+ <div class="actions"><a class="btn green-btn" target="_blank" rel="noopener" href="https://wa.me/265991478141?text=Hello%2C%20I%20would%20like%20help%20choosing%20a%20business%20idea%20for%20my%20budget.">Ask for business idea guidance</a></div>
+</div></section>
+
+<section id="learning"><div class="container">
+ <div class="section-title"><div><span class="eyebrow">Learn and improve</span><h2 class="heading">📚 Practical Business Tips</h2><p>Small habits that can help a business owner make better decisions and understand how the business is performing.</p></div></div>
+ <div class="grid">
+  <article class="card"><div class="icon">🧮</div><h3>Separate business and personal money</h3><p>Record business income and expenses separately. Avoid spending all sales money before calculating the actual profit.</p></article>
+  <article class="card"><div class="icon">📝</div><h3>Keep daily records</h3><p>Write down each sale, purchase, expense and amount owed. Review the records regularly.</p></article>
+  <article class="card"><div class="icon">🤝</div><h3>Understand your customers</h3><p>Ask what customers need, listen to complaints and use feedback to improve products and service.</p></article>
+  <article class="card"><div class="icon">📦</div><h3>Control your stock</h3><p>Count stock, identify slow-moving items and plan purchases carefully to reduce avoidable losses.</p></article>
+  <article class="card"><div class="icon">🎯</div><h3>Set clear targets</h3><p>Set realistic weekly or monthly sales targets and compare your actual results with your plan.</p></article>
+  <article class="card"><div class="icon">💵</div><h3>Know your profit</h3><p>Subtract the full cost of buying or producing goods and operating expenses from sales income to understand profit.</p></article>
+ </div>
+</div></section>
+
+<section class="dark-section" id="opportunities"><div class="container">
+ <div class="section-title"><div><span class="eyebrow" style="color:#f4b942">Grow your skills and business</span><h2 class="heading">🌍 Opportunities & Programmes</h2><p>Find out about business support, learning programmes and opportunities shared by NyaudeE Business Centre.</p></div></div>
+ <div class="grid">
+  <article class="card opportunity"><span class="tag">Business guidance</span><h3>🚀 Business Booster 30</h3><p>A 30-day business guidance programme covering business analysis, practical guidance and progress support.</p><p style="margin-top:10px"><strong>Listed subscription: MWK 10,000.</strong></p><p>Contact us to confirm current enrolment, payment instructions and programme details before paying.</p><a class="btn primary" target="_blank" rel="noopener" href="https://wa.me/265991478141?text=Hello%2C%20I%27m%20interested%20in%20Business%20Booster%2030.%20Please%20confirm%20the%20current%20joining%20details.">📲 Enquire about the programme</a></article>
+  <article class="card opportunity"><span class="tag">Training</span><h3>🎓 Business learning</h3><p>Interested in business management, entrepreneurship or practical skills training? Contact us to ask about upcoming learning opportunities.</p><a class="btn light-btn" target="_blank" rel="noopener" href="https://wa.me/265991478141?text=Hello%2C%20please%20inform%20me%20about%20upcoming%20business%20training%20opportunities.">Ask about training</a></article>
+  <article class="card opportunity"><span class="tag">Share an opportunity</span><h3>📢 Opportunity updates</h3><p>Follow our social platforms for business information, updates and opportunities shared with our community.</p><a class="btn light-btn" href="#follow">Follow our updates</a></article>
+ </div>
+</div></section>
+
+<section id="follow"><div class="container"><div class="social-panel">
+ <span class="eyebrow">Stay connected</span><h2 class="heading">📣 Follow NyaudeE Business Centre</h2><p>Get business ideas, practical tips, product updates and announcements through our social platforms. Follow the channels below to stay connected.</p>
+ <div class="actions"><a class="btn green-btn" href="https://www.facebook.com/share/1FfSyo4Ppt/" target="_blank" rel="noopener">📘 Follow on Facebook</a><a class="btn primary" href="https://whatsapp.com/channel/0029VbDEzTODJ6H7t8dAyS1A" target="_blank" rel="noopener">📱 Follow WhatsApp Channel</a></div>
+ </div></div></section>
+
+<section class="soft" id="contact"><div class="container"><div class="section-title"><div><span class="eyebrow">We are ready to hear from you</span><h2 class="heading">📞 Contact Us</h2><p>Ask about products, place an enquiry or request information about business ideas and programmes.</p></div></div>
+ <div class="contact-grid">
+  <div class="contact-card"><h3>Get in touch</h3><p style="color:var(--muted)">For product enquiries and business information, contact NyaudeE Business Centre using the details below.</p><div class="contact-list">
+   <div class="contact-row"><strong>WhatsApp / Phone</strong><a href="https://wa.me/265991478141" target="_blank" rel="noopener">+265 991 478 141</a></div>
+   <div class="contact-row"><strong>Alternative phone</strong><a href="tel:+265893184815">+265 893 184 815</a></div>
+   <div class="contact-row"><strong>Facebook</strong><a href="https://www.facebook.com/share/1FfSyo4Ppt/" target="_blank" rel="noopener">Visit our Facebook page</a></div>
+   <div class="contact-row"><strong>WhatsApp Channel</strong><a href="https://whatsapp.com/channel/0029VbDEzTODJ6H7t8dAyS1A" target="_blank" rel="noopener">Follow our channel</a></div>
+  </div><a class="btn green-btn" target="_blank" rel="noopener" href="https://wa.me/265991478141?text=Hello%20NyaudeE%20Business%20Centre%2C%20I%20would%20like%20to%20make%20an%20enquiry.">Message us on WhatsApp</a></div>
+  <div class="contact-card"><div class="icon" style="font-size:2.8rem">🇲🇼</div><h3>Supporting business growth in Malawi</h3><p style="color:var(--muted)">NyaudeE Business Centre brings products, business knowledge and opportunities together in one accessible place. We welcome your questions, feedback and product enquiries.</p><div class="actions"><a class="btn light-btn" href="#shop">Browse products</a><a class="btn light-btn" href="#ideas">Explore ideas</a></div></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="container footer-row"><div><div class="footer-brand">NyaudeE Business Centre</div><div class="footer-small">Products • Business Ideas • Business Tips • Opportunities</div></div><div class="footer-small">© <span id="year">2026</span> NyaudeE Business Centre. All rights reserved.</div></div></footer>
+<a class="backtop" href="#home" aria-label="Back to top">↑</a>
+<script>
+function toggleMenu(){const nav=document.getElementById('mainNav');const btn=document.querySelector('.menu');const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));}
+document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('mainNav').classList.remove('open');document.querySelector('.menu').setAttribute('aria-expanded','false');}));
+document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');const filter=button.dataset.filter;document.querySelectorAll('.product').forEach(card=>{card.hidden=filter!=='all'&&card.dataset.category!==filter;});}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
